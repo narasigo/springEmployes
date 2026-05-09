@@ -57,4 +57,9 @@ public class EmployeeControler {
 	public String delete(@PathVariable Integer code) {
 		return employeeService.deleteEmployee(code);
 	}
+	@GetMapping("/get/{code}")
+	public Employee getEmployee(@PathVariable Integer code) {
+
+	    return employeeService.getEmployeeById(code);
+	}
 }

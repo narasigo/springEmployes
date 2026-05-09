@@ -16,5 +16,6 @@ public interface EmployeeService {
 
 	String updateEmployee(Integer code, Employee employee);
 	String deleteEmployee(Integer code);
+	Employee getEmployeeById(Integer code);
 
 }

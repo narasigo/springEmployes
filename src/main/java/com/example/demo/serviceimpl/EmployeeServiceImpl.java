@@ -61,4 +61,15 @@ public class EmployeeServiceImpl implements EmployeeService {
 		return "user not found";
 	}
 
+	@Override
+	public Employee getEmployeeById(Integer code) {
+		Optional<Employee> employee = employeeRepo.findById(code);
+
+	    if(employee.isPresent()) {
+	        return employee.get();
+	    }
+
+	    return null;
+	}
+
 }
